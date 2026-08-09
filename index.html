@@ -789,8 +789,7 @@ function vAdmin(){
   if(!S.admin.dentro) return `<div class="login"><form class="panel" id="formLogin">
       <div class="marca" style="justify-content:center">${marcaHTML()}</div>
       <h2 style="font-size:1.4rem;text-align:center">Panel de administración</h2>
-      <div class="campo"><label for="lEmail">Email</label><input id="lEmail" value="admin@limpivo.com"></div>
-      <div class="campo"><label for="lPass">Contraseña</label><input id="lPass" type="password" placeholder="Contraseña"></div>
+      <div class="campo"><label for="lPass">Contraseña</label><input id="lPass" type="password" placeholder="Contraseña" autofocus></div>
       <button class="btn" style="justify-content:center">Entrar</button>
       <div id="lError"></div>
     </form></div>`;
